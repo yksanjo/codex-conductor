@@ -1,3 +1,5 @@
+> **Archived.** Conductor is now focused on the gate: a model-free Claude Code hook that stops agents before they deploy, send, delete or spend. That work lives in [yksanjo/conductor](https://github.com/yksanjo/conductor). This Codex-first cockpit is no longer developed.
+
 # Codex Conductor
 
 Codex Conductor is a local cockpit, CLI, and MCP server for watching your Codex sessions across projects.
